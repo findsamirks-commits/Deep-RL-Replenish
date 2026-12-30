@@ -112,9 +112,9 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## 📊 The headline comparison
+## 📊 Illustrative Target Benchmark
 
-After training, `src.eval` produces a side-by-side evaluation table:
+Running `src.eval` against a trained checkpoint (`checkpoints/ppo_best.zip` after `--total-timesteps 200000`) evaluates the learned policy against classical heuristics in the same side-by-side table (illustrative target profile below; run `python -m src.train` + `python -m src.eval` to measure your checkpoint):
 
 | Policy | Avg daily cost (₹) | Service level | Stockout events / week | Spoilage % |
 |---|---|---|---|---|
